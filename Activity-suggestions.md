@@ -1,0 +1,5 @@
+- Have a beer at Satellite: "Craving a break from all that studying? Head on over to Satellite and grab a cold one."
+- Doom scrolling on Reddit: "Sometimes you just need to unplug from reality and lose yourself in a sea of memes, cat videos and conspiracy theories. Find a cozy spot under a tree and start doom scrolling on Reddit."
+- Binge on Netflix: "Find an empty classroom, connect your laptop to the projector, and indulge in a Netflix marathon."
+- Enjoy a shower: "Take a break from the books and find one of the hidden showers on campus. Enjoy the solitude and relaxation of a hot shower and let your worries wash away. Invite a friend, for extra points."
+- Nap: "Head over to the Rolex and cuddle a Fatboy. Close your eyes and dream of a world without exams."
