@@ -1,5 +1,5 @@
 # Individual
-## Orelian
+## Orélian
 
 ## Athena
 
