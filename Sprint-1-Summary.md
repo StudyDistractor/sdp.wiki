@@ -12,5 +12,7 @@ During this sprint, my focus was on procrastination activities. I worked on defi
 I had two tasks during the first sprint. The first one was doing the login, which I have done and tested locally. I will take some time in the next sprint to test it correctly. However I faced some difficulties on the different dependencies and with the fact that I was using a new API for me. In the end, it has taken more time that estimated. For the second task I had to implement the authentication functions, and the interface. it still was a little bit unclear and I figured out that the task was much larger than expected. After some discussion with the team, I have made a plan of what I will do to accomplish this task in the future.
 
 ## Yohan
+During this sprint, I had to familiarize myself with material3 design, jetpack compose, and firebase. I haven't made many tests because it didn't fit in the timespan allocated for this sprint.
 
 # Team summary (Scrum Master)
+We spent a lot of time merging, this needs to be optimized and planned before the sprint. Everyone did their tasks to a certain extent, everything was reviewed and merged to the main branch. We discussed about testing frameworks and which material version we would use. 
