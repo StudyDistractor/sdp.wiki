@@ -8,6 +8,7 @@ During the sprint, my main focus was on implementing the Google Maps feature for
 ## Willy
 
 ## Adrien
+I had two task during the first sprint. The first one was doing the login, which I have done and tested locally. I will take some time in the next sprint to test it correctly. However I faced some difficulties on the different dependencies and with the fact that I was using a new API for me. In the end, it has taken more time that estimated. Regarding the second task, it still was a little bit unclear and I figured out that the task was much larger than expected. After some discussion with the team, I have made a local plan of what I will do to accomplish this task in the future.
 
 ## Yohan
 
