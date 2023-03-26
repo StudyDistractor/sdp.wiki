@@ -100,3 +100,27 @@ class LoginActivityTest {
 
 ```
 
+## Fixing JaCoCo and Hilt conflict
+
+JaCoCo will struggle to compute the test coverage with Hilt, because Hilt generates new files for injection and JaCoCo doesn't seem to be able to keep track of them. As a result, the class will have 0% test coverage in the report. 
+
+However, there is a workaround that comes from this [comment](https://github.com/google/dagger/issues/1982#issuecomment-710964631) that comes from the Dagger Github. 
+
+tl;dr : 
+
+```kotlin 
+@AndroidEntryPoint
+class myActivityName : AppCompatActivity() { 
+    ...
+}
+```
+
+&rarr; becomes 
+
+```kotlin 
+@AndroidEntryPoint(AppCompatActivity::class)
+class myActivityName : Hilt_myActivityName() { 
+    ...
+}
+```
+
