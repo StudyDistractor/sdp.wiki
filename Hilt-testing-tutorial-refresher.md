@@ -104,7 +104,7 @@ class LoginActivityTest {
 
 JaCoCo encounters difficulties in calculating the test coverage when used in conjunction with Hilt framework. This is due to Hilt's generation of new injection files, which JaCoCo is incapable of effectively tracking. Consequently, the resulting report shows 0% test coverage for the class in question.
 
-Nevertheless, a potential solution has been suggested in this [comment](https://github.com/google/dagger/issues/1982#issuecomment-710964631)on the Dagger Github.
+Nevertheless, a potential solution has been suggested in this [comment](https://github.com/google/dagger/issues/1982#issuecomment-710964631) on the Dagger Github.
 
 tl;dr : 
 
