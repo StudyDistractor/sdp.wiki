@@ -22,7 +22,7 @@ This is exactly the same as what the `setContent` function would look like with 
 For the sake of the example we will migrate the class called `LoginActivity`.
 
 ## Create the template
-Create a new file called `LoginScreen` that contains the following template :
+Create a new file called `LoginScreen` in the package `ui` that contains the following template :
 ```java
 // imports
 
@@ -34,3 +34,9 @@ fun LoginScreen() {
   }
 }
 ```
+
+## Move the content
+Take everything that was in `setContent` and move it inside of `LoginScreen` as is.
+
+If you had helper functions, add them to a separate file (for example `Login.java`).
+
