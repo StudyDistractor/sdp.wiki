@@ -57,7 +57,7 @@ fun LoginScreen(
 }
 ```
 
-Then in the `Nav` file, you can handle the switch between those screens, passing data along accordingly.
+Then in the `Nav` file, add the screen (see examples that exist).
 
 
 
