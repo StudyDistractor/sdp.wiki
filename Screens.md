@@ -59,6 +59,6 @@ fun LoginScreen(
 
 Then in the `Nav` file, add the screen (see examples that exist).
 
-
-
+# What about context (for **toasts** for example)
+Replace all occurences of `this@[...]Activity` (for example `this@LoginActivity`) by `LocalContext.current`.
 
