@@ -14,8 +14,23 @@ Screen {
       style = MaterialTheme.typography.titleLarge,
       modifier = Modifier.testTag("welcome"),
     )
-  }
-} 
 ```
 
 This is exactly the same as what the `setContent` function would look like with Jetpack Compose, but inside a `Screen` block.
+
+# Migrating from an activity
+For the sake of the example we will migrate the class called `LoginActivity`.
+
+## Create the template
+Create a new file called `LoginScreen` that contains the following template :
+```java
+// imports
+
+@Composable
+@Preview("Login Screen")
+fun LoginScreen() {
+  Screen {
+    // Content will go here
+  }
+}
+```
