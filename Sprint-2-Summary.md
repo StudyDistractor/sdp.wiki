@@ -13,3 +13,4 @@ During the sprint, I added Hilt for easier dependency injection in Android activ
 
 
 # Team summary (Scrum Master)
+During the sprint, our team was not able to meet frequently due to various reasons. As a result, we were left with a significant amount of work to complete towards the end of the sprint. To improve our workflow and productivity, we acknowledge the importance of consistent meetings to promote better communication and collaboration among team members. By meeting regularly, we can express our challenges more effectively and work together to address them in a timely and effective manner.
