@@ -5,7 +5,7 @@ During this sprint, my tasks where to implement the tests using hilt for the spr
 
 
 ## Willy
-
+During the sprint, I added Hilt for easier dependency injection in Android activities and created a wiki page to assist others in utilizing Hilt. I also enabled users to add new procrastination activities to the database. My final task was to suggest random activities to the user through notifications, but testing took longer than expected due to difficulties with app permissions and mocking them during testing. However, I remain confident that I can finish this task in the next sprint, and overall, I am satisfied with my contributions to the project.
 
 ## Adrien
 
