@@ -6,3 +6,4 @@
 | Enjoy a shower           | "Take a break from the books and find one of the hidden showers on campus. Enjoy the solitude and relaxation of a hot shower and let your worries wash away. Invite a friend, for extra points." | 46.5204457,6.5656575 (CM 0 93.56) |
 | Nap                      | "Head over to the Rolex and cuddle a Fatboy. Close your eyes and dream of a world without exams."                                                                                                | 46.5194749,6.566548               |
 | Quit EPFL | |
+| Check ALL your social media ||
