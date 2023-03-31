@@ -14,6 +14,7 @@ During the sprint, I added Hilt for easier dependency injection in Android activ
 ## Adrien
 
 ## Yohan
+During this sprint, I mainly migrated the project from activities to screens. It makes things a lot clearer and a lot more maintainable. It still needs some tweaking (there are still some activities that were not migrated) that is planned for the next sprint. I tested the thing thoroughly. I also made a big frustrating review on #60, and I think it's good that we start doing such thorough reviews. As I stated there, since that review was unexpected, I only requested changes so they are resolved next sprint.
 
 
 # Team summary (Scrum Master)
