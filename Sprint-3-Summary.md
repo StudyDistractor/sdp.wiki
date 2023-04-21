@@ -9,7 +9,11 @@ Additionally, I was also supposed to work on adding tests for the DistractionLis
 Since I realized that the DistractionList component did not need much testing, I shifted my focus to adding tests for other parts of the code to improve test coverage. In the future, I will make sure to coordinate better with my colleagues to avoid this kind of overlap and make better use of my time.
 
 ## Willy
+I worked on the distraction list the whole sprint. I first did a refactor to screen and improved the design a little bit, then I implemented a filter panel for the list aswell. It took me way more time that expected, because the logic was not easy for me. But once I figured it out, it was easy to test. 
 
+We had a some coordination problems. My tasks were colliding with Athena and Orelian which required compromises. 
+
+For the next sprint I think we should communicate more to help each other.
 
 ## Adrien
 
