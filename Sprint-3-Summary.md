@@ -29,3 +29,5 @@ First, I had to refactor my last commit because it was lacking tests and the cod
 
 
 # Team summary (Scrum Master)
+
+During this sprint, we were caught short by the return from vacations and the midterm. Therefore, we had some gaps in communication with the whole group. We managed to do our tasks almost completely, but there was a lack of coherence between different points developed during this sprint between the whole group. We are aware of this lack and it will have to be corrected. However, a good communication during the pull review and many points were clarified with the help of different group members and there was a good communication thanks to Telegram to make the pull request go well and efficiently.
