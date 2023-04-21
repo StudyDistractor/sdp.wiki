@@ -1,6 +1,12 @@
 # Individual
 ## Orélian
 
+During this sprint, I have worked on Friends and Distractions features. I had to add screen to show your list of friend and add the possibility to add and remove friend to it. Also for the Distraction part, I had to add the possibility for a logged User to add feedback (A commentary of the Distraction), like or dislike and to see all the other feedback/like/dislike of the Distraction and see all of that in a new Screen.
+
+During development, I had issue with the real-time update of the list of friend and the tag when added to the database. I talked about it with Willy about a solution but I didn't achieve to make it instantaneous. We will need to talk about it and find a good solution for this kind of issues.
+
+I also did the pull review of Adrien and Willy, and also small one of Athena and Yohan. With Willy and Adrien, we were able to find compromise between use due to some conflict in our implementation. And we needed to do some refactor to avoid name conflict.
+
 ## Athena
 During the sprint, my focus was on improving the Distraction activity page. I had to consider the placement and alignment of various elements, source icons that complemented the design and change different parts of the code and database as needed.
 
