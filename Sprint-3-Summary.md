@@ -24,9 +24,9 @@ For the next sprint I think we should communicate more to help each other.
 ## Adrien
 
 First, I had to refactor my last commit because it was lacking tests and the code was inconsistent (name of classes, non logic function, etc). Then I had to create the UserData class which took me much longer than expected as I was gone in a wrong direction and I did not respect the modelview principle. Finally, I did not manage to finish the google authentication as I was not sure how to correctly implement it within our project architecture
+
 ## Yohan
-
-
+Very bad timing for me this sprint, so much so that I didn't finish in time for a merged PR. I did have time to make a draft, and to make all the conceptual decisions that will lead to a quality PR. You can see the new clean file hierarchy in my draft PR description. I tried to follow as closely as possible the MVVM paradigm. I'm glad I at least have the conceptual precise idea of how to make our project very very clean.
 
 # Team summary (Scrum Master)
 
