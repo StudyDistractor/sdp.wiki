@@ -21,6 +21,6 @@ My PR was about making the codebase a lot cleaner, and adding standards for more
 Added bonus: now we don't need hilt :)
 
 # Team summary (Scrum Master)
-During this sprint, we manage to complete nearly all of our tasks. However, we struggled a lot because of the rebasing as Yohan pushed his PR that modifies cleanly the architecture almost at the end of the sprint. Hence, we had to adapt our PR to the new arichtecture after establishing the code. Regarding the communication within the team, it has improved since the last sprint as we could fix the different issues quicker than previously
+During this sprint, we manage to complete nearly all of our tasks. However, we struggled a lot because of the rebasing as Yohan pushed his PR that modifies cleanly the architecture almost at the end of the sprint. Hence, we had to adapt our PR to the new architecture after establishing the code. Regarding the communication within the team, it has improved since the last sprint as we could fix the different issues quicker than previously.
 
 
