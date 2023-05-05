@@ -8,7 +8,7 @@ But with the help of Yohan we've have been able to fix almost all issues. I have
 During the sprint, my focus was on implementing two new features and writing tests for them. The first feature was to add the ability to add location and tags when creating a new distraction activity. The second feature was to create a screen that would give the user a daily challenge. However, I faced a significant challenge when one of my colleagues made a major architecture revision, which resulted in changes to our project configuration and Java version. In the future, I will make sure to coordinate better with my colleagues to avoid such issues and to anticipate potential changes to the project's architecture.
 
 ## Willy
-
+I only managed to do one task this sprint, which is the bookmarks. It took me way longer to do because of UI bugs that I didn't encounter before. But the bookmarking works well. I also lost some time transitioning to the new architecture. I think next sprint I will be more productive because I am more familiar now. I also helped Yohan with the new architecture because he was also stuck in a UI bug where all UI objects were not updating properly. For the next sprint I hope to be quicker. 
 
 ## Adrien
 
