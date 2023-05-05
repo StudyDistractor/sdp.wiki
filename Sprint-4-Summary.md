@@ -11,7 +11,9 @@ During the sprint, my focus was on implementing two new features and writing tes
 I only managed to do one task this sprint, which is the bookmarks. It took me way longer to do because of UI bugs that I didn't encounter before. But the bookmarking works well. I also lost some time transitioning to the new architecture. I think next sprint I will be more productive because I am more familiar now. I also helped Yohan with the new architecture because he was also stuck in a UI bug where all UI objects were not updating properly. For the next sprint I hope to be quicker. 
 
 ## Adrien
-During this sprint, I only managed to complete one task, which is to change the birthday HashMap to an Int of UserData class. It took a lot of time because I have to adapt my PR to the new's project architecture which was complexe to adapt. I began to do the profile screen which shows to user all its information but it is clearly not done yet. For the following sprint, I will make to be sure to be really more efficient.
+During this sprint, I only managed to complete one task, which is to change the birthday HashMap to an Int of UserData class. It took a lot of time because I have to adapt my PR to the new's project architecture which was complexe to adapt. Hopefully, Yohan was very helpful to adapt my PR and now it works according to the architecture.
+
+I began to do the profile screen which shows to user all its information but it is clearly not done yet. For the following sprint, I will make to be sure to be really more efficient.
 
 ## Yohan
 My main PR took an exttttremely long time, a lot longer than expected. Thus it was merged late, and it took a lot of time for everyone in the team to rebase. I took a huge amount of time to help the others rebasing and following the new set of rules.
