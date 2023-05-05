@@ -17,5 +17,7 @@ I began to do the profile screen which shows to user all its information but it 
 
 ## Yohan
 My main PR took an exttttremely long time, a lot longer than expected. Thus it was merged late, and it took a lot of time for everyone in the team to rebase. I took a huge amount of time to help the others rebasing and following the new set of rules.
+My PR was about making the codebase a lot cleaner, and adding standards for more productivity in the following sprints. Before this PR, everyone was using their own set of standards which would make everything hard to use, review and read. Now, the standards are a lot more strict, but that will help us be more productive and not spend that much time figuring out for the 10th time how to do something in Android Studio.
+Added bonus: now we don't need hilt :)
 
 # Team summary (Scrum Master)
