@@ -2,7 +2,7 @@
 ## Orélian
 During this sprint my tasks was to fix the issues with the real time update of the firebase in the Ui, the adding of the navigation for the parts of the previous sprint, show the history of a particular friend when clicking on your friend list and the possibility to add likes/dislikes/feedback/tags to a particular distraction.
 
-The sprint as been split in to two phase, a first one where I have finished all my part before the push of the branch of Yohan about the migration with the ModelView structure and a second one where I have refactor all my branches for the new model. All of that as cause a lot a trouble in the group, and I have dramatically increase the time spend in our tasks.
+The sprint as been split in to two phase, a first one where I have finished all my parts before the push of the branch of Yohan about the migration with the ModelView structure and a second one where I have refactor all my branches for the new model. All of that as cause a lot a trouble in the group, and I have dramatically increase the time spend in our tasks.
 
 But with the help of Yohan we've have been able to fix almost all issues. I have also talk with Willy, Athena and Yohan in my pull request about the structure and the issues I have add and overall they have been very helpful. Particularity, with the update and the lifecycle of the mutable variables.
 
