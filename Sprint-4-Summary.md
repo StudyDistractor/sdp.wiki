@@ -14,6 +14,6 @@ I only managed to do one task this sprint, which is the bookmarks. It took me wa
 During this sprint, I only managed to complete one task, which is to change the birthday HashMap to an Int of UserData class. It took a lot of time because I have to adapt my PR to the new's project architecture which was complexe to adapt. I began to do the profile screen which shows to user all its information but it is clearly not done yet. For the following sprint, I will make to be sure to be really more efficient.
 
 ## Yohan
-
+My main PR took an exttttremely long time, a lot longer than expected. Thus it was merged late, and it took a lot of time for everyone in the team to rebase. I took a huge amount of time to help the others rebasing and following the new set of rules.
 
 # Team summary (Scrum Master)
