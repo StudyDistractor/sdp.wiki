@@ -9,7 +9,7 @@ During this sprint, my primary tasks involved creating a screen for creating eve
 ## Willy
 
 ## Adrien
-
+During this sprint, my main tasks was to implement the history of the events i.e. the events that are finished and in which the current user has taken part. The main challenge was to link each event to the chat and to maintain data integrity. After the task complete, I have done 2 small other tasks. The first one was adding a button directly in the bottom bar and the second one was to add a button to claim the points of an event in the history. The second one was more difficulte to do as it requires to create new data type in the database and maintain integrity.
 
 ## Yohan
 
