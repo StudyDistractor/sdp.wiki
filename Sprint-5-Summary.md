@@ -15,6 +15,6 @@ During this sprint, my main tasks was to implement the history of the events i.e
 
 
 # Team summary (Scrum Master)
-
-
+This sprint was primarily focused on destabilization, as we received new user stories and had to implement events in our application. Overall, I believe our planning was good, and we made significant progress in improving our teamwork and time estimation skills.
+Although there were some delays, our overall planning has improved compared to past sprints, with mostly early pull requests and timely reviews and we implemented almost all of our user stories.
 
