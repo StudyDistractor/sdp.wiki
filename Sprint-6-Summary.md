@@ -16,6 +16,7 @@ I mostly worked on improving the app overall, now it has a more modern feel to i
 During this sprint, I maily worked on increasing the overall code coverage with Athena. It was very challenging as the more we tested the more difficult it was to get the percentage to grow. At the end, it was very close but we manage to have 80% of code coverage. We did not have enough time to properly do it and I have the feeling to have rushed it. To conclude, I would say that I am pretty happy with the work achieve during this sprint
 
 ## Yohan
+During this sprint, I worked with Orélian on offline mode. He described our process very well, I don't have anything to add.
 
 # Team summary (Scrum Master)
 
