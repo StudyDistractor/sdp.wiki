@@ -13,7 +13,7 @@ During this sprint, my primary focus was on extending the tests of our app to ac
 I mostly worked on improving the app overall, now it has a more modern feel to it with updated UI and a drawer. I also fixed some bugs that was impacting the user experience a lot for example the distraction history not showing up. Overall, I feel like more coule have been done to have a more finished product but I am satisfied with my work this week.
 
 ## Adrien
-
+During this sprint, I maily worked on increasing the overall code coverage with Athena. It was very challenging as the more we tested the more difficult it was to get the percentage to grow. At the end, it was very close but we manage to have 80% of code coverage. We did not have enough time to properly do it and I have the feeling to have rushed it. To conclude, I would say that I am pretty happy with the work achieve during this sprint
 
 ## Yohan
 
