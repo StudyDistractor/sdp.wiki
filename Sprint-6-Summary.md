@@ -19,4 +19,4 @@ During this sprint, I maily worked on increasing the overall code coverage with 
 During this sprint, I worked with Orélian on offline mode. He described our process very well, I don't have anything to add.
 
 # Team summary (Scrum Master)
-
+The team was split in 3 groups. Two person on offline mode, two on testing, and the last one did bugs fixes. All tasks were completed in time and the team was efficient, but there were a lot of work to do. In particular, the testing team needed to work a lot in order to achieve the 80% coverage. I believe that we are way more efficient as a team that at the beginning of the semester.
